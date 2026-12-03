@@ -49,14 +49,14 @@ Gravador de lives para **Termux (Android)**, **Linux (Arch, Debian/Ubuntu e Fedo
 O `install.sh` é interativo. Por isso, baixe o arquivo e execute-o, em vez de usar `curl | sh`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/armariodecontos/lives-recorder/main/install.sh -o install.sh
+curl -fsSL https://raw.githubusercontent.com/dudu-martins/lives-recorder/main/install.sh -o install.sh
 sh install.sh
 ```
 
 Ou clone o repositório:
 
 ```bash
-git clone https://github.com/armariodecontos/lives-recorder.git
+git clone https://github.com/dudu-martins/lives-recorder.git
 cd lives-recorder
 sh install.sh
 ```

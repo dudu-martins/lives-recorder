@@ -8,7 +8,7 @@ NO_DEPS=0
 [ "${1:-}" = "--no-deps" ] && NO_DEPS=1
 
 STRIPCHAT_URL="https://raw.githubusercontent.com/nbtu/Streamlink-Stripchat-Plugin/main/stripchat.py"
-STRIPCHAT_FALLBACK_URL="https://raw.githubusercontent.com/armariodecontos/lives-recorder/main/streamlink-plugins/stripchat.py"
+STRIPCHAT_FALLBACK_URL="https://raw.githubusercontent.com/dudu-martins/lives-recorder/main/streamlink-plugins/stripchat.py"
 SCRIPT_DIR=$(cd "$(dirname "$0")" 2>/dev/null && pwd || echo .)
 
 say() { printf '%s\n' "$*"; }

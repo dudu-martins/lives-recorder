@@ -9,7 +9,7 @@ Versão nativa do `lives` para Windows 10 e 11, escrita em PowerShell. Ela usa o
 No PowerShell:
 
 ```powershell
-curl.exe -fsSL https://raw.githubusercontent.com/armariodecontos/lives-recorder/main/windows/install.ps1 -o install.ps1
+curl.exe -fsSL https://raw.githubusercontent.com/dudu-martins/lives-recorder/main/windows/install.ps1 -o install.ps1
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 

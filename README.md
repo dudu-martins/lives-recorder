@@ -175,15 +175,17 @@ livesfix /caminho/pasta       # só uma pasta
 livesfix /caminho/arquivo.ts  # um arquivo
 ```
 
-Pula arquivos cujo MKV já existe e remove TS vazios.
+Só processa arquivos `.ts`; qualquer outro tipo (como `.mp4`) é ignorado e nunca é apagado. Pula arquivos cujo MKV já existe e remove TS vazios.
 
 ## Como funciona
 
 Os arquivos são salvos assim:
 
 ```text
-<pasta base>/<Site>/<usuario>/d-AAAAMMDD-HHMMSS.mkv
+<pasta base>/<Site>/<usuario>/d-AAAAMMDD-HHMMSS-PID.mkv
 ```
+
+O final `PID` é o número do processo e evita colisão entre gravações iniciadas no mesmo segundo.
 
 - Um Ctrl+C durante a gravação para só o Streamlink; o script segue para a conversão.
 - Um segundo Ctrl+C durante a conversão a interrompe: o MKV incompleto é removido e o TS é mantido (use o `livesfix` depois).

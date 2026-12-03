@@ -3,7 +3,7 @@
 
 param([switch]$NoDeps)
 
-$RepoRaw      = 'https://raw.githubusercontent.com/armariodecontos/lives-recorder/main'
+$RepoRaw      = 'https://raw.githubusercontent.com/dudu-martins/lives-recorder/main'
 $StripchatUrl = 'https://raw.githubusercontent.com/nbtu/Streamlink-Stripchat-Plugin/main/stripchat.py'
 $ScriptDir    = if ($PSScriptRoot) { $PSScriptRoot } else { (Get-Location).Path }
 
